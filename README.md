@@ -1,2 +1,2 @@
-# Capstone-Project--Group-132
+# Capstone-Project--Group-132-Climate-Risk-Task
 Group 132 Machine Learning Capstone Project for Incubator Hub.
